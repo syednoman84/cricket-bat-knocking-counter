@@ -1,0 +1,7 @@
+{
+  "sample_rate": 44100,
+  "buffer_size": 2048,
+  "detection_threshold": 0.1,
+  "minimum_interval": 50,
+  "high_pass_cutoff": 80.0
+}
